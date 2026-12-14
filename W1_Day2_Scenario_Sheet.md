@@ -4,7 +4,7 @@
 
 Prepare positive, negative, and boundary test scenarios for a demo e-commerce website.
 
-- **Application under test:** SauceDemo (Swag Labs)
+- **Application under test:** SauceDemo
 - **URL:** https://www.saucedemo.com/
 - **Testing type:** Manual, black-box functional testing
 - **Scope:** Login, product inventory, cart, and checkout
@@ -42,16 +42,15 @@ SauceDemo is a practice shopping application. Use only its published/demo test a
 - [x] Negative scenarios are included.
 - [x] Boundary scenarios are included.
 - [x] Each scenario has an expected result.
-- [ ] Scenarios reviewed by trainer/peer.
+- [ ] Scenarios reviewed by trainer.
 - [ ] Scenarios manually executed and actual results recorded.
 
 ## Review and execution record
 
 | Review / execution field | Value |
 |---|---|
-| Prepared by | Learner |
+| Prepared by | Ram |
 | Reviewer | Pending |
-| Review date | Pending |
 | Execution date | Pending |
 | Overall result | Not executed — scenario design only |
 
